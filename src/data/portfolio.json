@@ -192,70 +192,9 @@
     }
   ],
   "currency": "CHF",
-  "prices": [
-    {
-      "title_de": "Organic Content",
-      "title_en": "Organic content",
-      "rows": [
-        {
-          "label_de": "1 Video",
-          "label_en": "1 video",
-          "price_de": "ab 180",
-          "price_en": "from 180"
-        },
-        {
-          "label_de": "3 Videos",
-          "label_en": "3 videos",
-          "price_de": "ab 490",
-          "price_en": "from 490"
-        },
-        {
-          "label_de": "5 Videos",
-          "label_en": "5 videos",
-          "price_de": "ab 750",
-          "price_en": "from 750"
-        },
-        {
-          "label_de": "3 in 1 Couple-Paket",
-          "label_en": "3-in-1 couple package",
-          "price_de": "ab 450",
-          "price_en": "from 450"
-        }
-      ]
-    },
-    {
-      "title_de": "Paid Ads",
-      "title_en": "Paid ads",
-      "rows": [
-        {
-          "label_de": "1 Video",
-          "label_en": "1 video",
-          "price_de": "ab 230",
-          "price_en": "from 230"
-        },
-        {
-          "label_de": "3 Videos",
-          "label_en": "3 videos",
-          "price_de": "ab 640",
-          "price_en": "from 640"
-        },
-        {
-          "label_de": "5 Videos",
-          "label_en": "5 videos",
-          "price_de": "ab 980",
-          "price_en": "from 980"
-        },
-        {
-          "label_de": "3 in 1 Couple-Paket",
-          "label_en": "3-in-1 couple package",
-          "price_de": "ab 590",
-          "price_en": "from 590"
-        }
-      ]
-    }
-  ],
-  "prices_note_de": "In jedem Paket inklusive: Konzeption & Skript, Dreh & Schnitt, 1–2 Revisionen pro Video, 2 zusätzliche Hooks, Hochformat 9:16. Das Couple-Paket enthält 3 Videos zu einem Produkt: als Paar, mit Frou Domi und mit Herr Domi. Paid Ads inklusive Nutzungsrechte für 3 Monate. Extras: Rohmaterial +30 %, Express unter 5 Tagen +25 %, weitere Formate auf Anfrage.",
-  "prices_note_en": "Included in every package: concept & script, filming & editing, 1–2 revisions per video, 2 additional hooks, vertical 9:16 format. The couple package includes 3 videos for one product: as a couple, with Frou Domi and with Herr Domi. Paid ads include usage rights for 3 months. Extras: raw footage +30 %, express delivery under 5 days +25 %, other formats on request.",
+  "prices": [],
+  "prices_note_de": "",
+  "prices_note_en": "",
   "cta_title_de": "Lust auf ein Projekt?",
   "cta_title_en": "Fancy a project together?",
   "cta_text_de": "Wir erstellen authentischen UGC-Content für eure Zielgruppe, als Paar oder einzeln. Erzählt uns von eurem Produkt, wir melden uns persönlich bei euch.",
