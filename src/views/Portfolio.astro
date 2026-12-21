@@ -26,6 +26,7 @@ const photos = list(p.photos).filter((x) => x?.image);
 const locations = list(p.locations).filter((x) => x?.image);
 const drone = list(p.drone).filter((x) => x?.video);
 const prices = list(p.prices).filter((x) => x?.title_de);
+const brands = list(p.brands).filter((x) => x?.logo);
 const ctaImgs = list(p.cta_images).filter((x) => x?.image).slice(0, 2);
 const tags = list(de ? p.tags_de : p.tags_en || p.tags_de);
 const playLabel = de ? 'Video abspielen' : 'Play video';
@@ -103,6 +104,24 @@ const desc = `${p.name}: ${pp(p, 'claim', lang)} ${tags.join(' · ')}`;
             <div class="ph"><Photo src={x.image || (x.title_de.includes('Oreo') ? s.photo_oreo : '')} alt={pp(x, 'title', lang)} label="Oreo" tone={i} sizes="(max-width: 760px) 45vw, 260px" /></div>
             <h3 class="cap">{pp(x, 'title', lang)}</h3>
             <p>{pp(x, 'text', lang)}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <!-- Brands -->
+  {brands.length > 0 && (
+    <section id="brands" class="wrap section brands-sec">
+      <h2>{pp(p, 'brands_title', lang) || (de ? 'Brands, für die wir bereits Content erstellt haben' : "Brands we've already created content for")}</h2>
+      <ul class="brands">
+        {brands.map((b) => (
+          <li>
+            {b.url ? (
+              <a href={b.url} target="_blank" rel="noopener" title={b.name}><img src={b.logo} alt={b.name} loading="lazy" decoding="async" /></a>
+            ) : (
+              <span title={b.name}><img src={b.logo} alt={b.name} loading="lazy" decoding="async" /></span>
+            )}
           </li>
         ))}
       </ul>
@@ -259,6 +278,18 @@ const desc = `${p.name}: ${pp(p, 'claim', lang)} ${tags.join(' · ')}`;
   .persp .ph { aspect-ratio: 1; }
   .persp h3.cap { font-weight: 400; margin: 0; padding-bottom: 4px; }
   .persp p { margin: 0; padding: 0 8px; text-align: center; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.45; }
+
+  /* Brands */
+  .brands-sec { text-align: center; }
+  .brands { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 2vw, 20px); }
+  .brands li { display: flex; }
+  .brands a, .brands span { flex: 1; display: flex; align-items: center; justify-content: center; height: 112px; padding: 18px 22px; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); }
+  .brands img { display: block; max-width: 100%; max-height: 54px; width: auto; height: auto; object-fit: contain; }
+  @media (hover: hover) {
+    .brands img { filter: grayscale(1); opacity: 0.85; transition: filter 0.25s ease, opacity 0.25s ease; }
+    .brands a:hover img, .brands a:focus-visible img { filter: none; opacity: 1; }
+  }
+  @media (max-width: 760px) { .brands { grid-template-columns: repeat(2, minmax(0, 1fr)); } .brands a, .brands span { height: 92px; padding: 14px 16px; } .brands img { max-height: 44px; } }
 
   /* Videos */
   .section-head h2 { margin: 0; }

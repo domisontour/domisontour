@@ -819,6 +819,32 @@ content:
           - name: image
             label: Foto
             type: image
+      - name: brands_title_de
+        label: Titel Brands (Deutsch)
+        type: string
+      - name: brands_title_en
+        label: Titel Brands (Englisch)
+        type: string
+      - name: brands
+        label: Brands (Logos)
+        type: object
+        description: "Logos der Marken, für die ihr Content erstellt habt. Leer = Abschnitt wird nicht angezeigt. Am besten PNG mit transparentem Hintergrund oder SVG."
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}"
+        fields:
+          - name: name
+            label: Name der Marke
+            type: string
+            required: true
+          - name: logo
+            label: Logo
+            type: image
+            required: true
+          - name: url
+            label: Website (optional)
+            type: string
       - name: videos
         label: UGC-Videos
         type: object

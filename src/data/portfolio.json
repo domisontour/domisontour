@@ -82,6 +82,50 @@
       "image": ""
     }
   ],
+  "brands_title_de": "Brands, für die wir bereits Content erstellt haben",
+  "brands_title_en": "Brands we've already created content for",
+  "brands": [
+    {
+      "name": "Rhomberg",
+      "logo": "/uploads/portfolio/brands/rhomberg.png",
+      "url": "https://www.rhomberg.ch"
+    },
+    {
+      "name": "Luvy",
+      "logo": "/uploads/portfolio/brands/luvy.png",
+      "url": "https://www.luvy.ch"
+    },
+    {
+      "name": "King's",
+      "logo": "/uploads/portfolio/brands/kings.png",
+      "url": "https://www.kings.ch"
+    },
+    {
+      "name": "Lotto Scanner",
+      "logo": "/uploads/portfolio/brands/lottoscanner.svg",
+      "url": "https://lottoscanner.de"
+    },
+    {
+      "name": "Pearley",
+      "logo": "/uploads/portfolio/brands/pearley.png",
+      "url": "https://pearley.ch"
+    },
+    {
+      "name": "SOS144",
+      "logo": "/uploads/portfolio/brands/sos144.png",
+      "url": "https://www.sos144.ch"
+    },
+    {
+      "name": "Texterschmiede",
+      "logo": "/uploads/portfolio/brands/texterschmiede.png",
+      "url": "https://konradschmied.com"
+    },
+    {
+      "name": "peplement",
+      "logo": "/uploads/portfolio/brands/peplement.svg",
+      "url": "https://peplement.ch"
+    }
+  ],
   "videos": [
     {
       "video": "/uploads/portfolio/ugc-rucksack.mp4",

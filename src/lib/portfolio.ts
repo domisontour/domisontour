@@ -24,6 +24,7 @@ export function portfolioSections(lang: Lang) {
     {
       name: de ? 'Unsere Arbeit' : 'Our work',
       items: [
+        { id: 'brands', label: 'Brands', show: has(p.brands, 'logo') },
         { id: 'videos', label: de ? 'UGC-Videos' : 'UGC videos', show: has(p.videos, 'video') },
         { id: 'photos', label: de ? 'UGC-Fotos' : 'UGC photos', show: has(p.photos, 'image') },
         { id: 'drone', label: de ? 'Drohnenaufnahmen' : 'Drone footage', show: has(p.drone, 'video') },
