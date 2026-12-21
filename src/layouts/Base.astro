@@ -54,9 +54,9 @@ const pfBase = path('portfolio', lang);
 const pfIds = new Set(portfolioSections(lang).flatMap((g) => g.items.map((i) => i.id)));
 const ugcNav = [
   { id: 'about', label: de ? 'Wer wir sind' : 'Who we are' },
-  { id: 'brands', label: 'Brands' },
   { id: 'videos', label: 'Videos' },
   { id: 'photos', label: de ? 'Fotos' : 'Photos' },
+  { id: 'brands', label: 'Brands' },
   { id: 'prices', label: de ? 'Preise' : 'Prices' },
   { id: 'collab', label: tr.nav_collab, href: path('collab', lang) },
   { id: 'contact', label: de ? 'Kontakt' : 'Contact' },

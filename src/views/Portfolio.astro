@@ -110,24 +110,6 @@ const desc = `${p.name}: ${pp(p, 'claim', lang)} ${tags.join(' · ')}`;
     </section>
   )}
 
-  <!-- Brands -->
-  {brands.length > 0 && (
-    <section id="brands" class="wrap section brands-sec">
-      <h2>{pp(p, 'brands_title', lang) || (de ? 'Brands, für die wir bereits Content erstellt haben' : "Brands we've already created content for")}</h2>
-      <ul class="brands">
-        {brands.map((b) => (
-          <li>
-            {b.url ? (
-              <a href={b.url} target="_blank" rel="noopener" title={b.name}><img src={b.logo} alt={b.name} loading="lazy" decoding="async" /></a>
-            ) : (
-              <span title={b.name}><img src={b.logo} alt={b.name} loading="lazy" decoding="async" /></span>
-            )}
-          </li>
-        ))}
-      </ul>
-    </section>
-  )}
-
   <!-- UGC-Videos -->
   {videos.length > 0 && (
     <section id="videos" class="band">
@@ -211,6 +193,26 @@ const desc = `${p.name}: ${pp(p, 'claim', lang)} ${tags.join(' · ')}`;
           ))}
         </div>
         {pp(p, 'prices_note', lang) && <p class="note-line">{pp(p, 'prices_note', lang)}</p>}
+      </div>
+    </section>
+  )}
+
+  <!-- Brands -->
+  {brands.length > 0 && (
+    <section id="brands" class="band">
+      <div class="wrap section brands-sec">
+      <h2>{pp(p, 'brands_title', lang) || (de ? 'Brands, für die wir bereits Content erstellt haben' : "Brands we've already created content for")}</h2>
+      <ul class="brands">
+        {brands.map((b) => (
+          <li>
+            {b.url ? (
+              <a href={b.url} target="_blank" rel="noopener" title={b.name}><img src={b.logo} alt={b.name} loading="lazy" decoding="async" /></a>
+            ) : (
+              <span title={b.name}><img src={b.logo} alt={b.name} loading="lazy" decoding="async" /></span>
+            )}
+          </li>
+        ))}
+      </ul>
       </div>
     </section>
   )}
